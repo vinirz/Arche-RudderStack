@@ -1,0 +1,45 @@
+[
+  {
+    "id": "usr-001",
+    "name": "Ana Souza",
+    "email": "ana@exemplo.com",
+    "password": "123456",
+    "avatar": "👩"
+  },
+  {
+    "id": "usr-002",
+    "name": "Bruno Lima",
+    "email": "bruno@exemplo.com",
+    "password": "123456",
+    "avatar": "👨"
+  },
+  {
+    "id": "usr-003",
+    "name": "Carla Mendes",
+    "email": "carla@exemplo.com",
+    "password": "123456",
+    "avatar": "👩‍💼"
+  },
+  {
+    "id": "usr-004",
+    "name": "Clayton Silva",
+    "email": "clayton@exemplo.com",
+    "password": "123456",
+    "avatar": "👨‍💼"
+  },
+  {
+    "id": "usr-005",
+    "name": "Jorge Lima",
+    "email": "jorge@exemplo.com",
+    "password": "123456",
+    "avatar": "👨"
+  },
+  {
+    "id": "usr-admin",
+    "name": "Administrador",
+    "email": "admin@arche.com",
+    "password": "admin123",
+    "avatar": "",
+    "role": "admin"
+  }
+]
