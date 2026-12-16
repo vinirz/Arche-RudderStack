@@ -37,7 +37,7 @@
       }(),window.rudderAnalyticsAddScript("".concat(sdkBaseUrl,"/").concat(sdkVersion,"/").concat(window.rudderAnalyticsBuildType,"/").concat(sdkFileName),"data-rsa-write-key",cfg.writeKey)
       },
       cfg.writeKey&&cfg.dataPlaneUrl&&("undefined"==typeof Promise||"undefined"==typeof globalThis?window.rudderAnalyticsAddScript("https://polyfill-fastly.io/v3/polyfill.min.js?version=3.111.0&features=Symbol%2CPromise&callback=rudderAnalyticsMount"):window.rudderAnalyticsMount())
-      ;var loadOptions={};cfg.writeKey&&cfg.dataPlaneUrl&&rudderanalytics.load(cfg.writeKey,cfg.dataPlaneUrl,loadOptions)}}}();
+      ;var loadOptions={uaChTrackLevel: "full"};cfg.writeKey&&cfg.dataPlaneUrl&&rudderanalytics.load(cfg.writeKey,cfg.dataPlaneUrl,loadOptions)}}}();
     </script>
   </head>
   <body>
